@@ -1,0 +1,57 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.csproj
+!Tools/**/*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+
+# Rust
+Tools/RustMeshGen/target/
+Tools/DllToolShim/bin/
+Tools/DllToolShim/obj/
+Tools/CompileCheck/bin/
+Tools/CompileCheck/obj/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Castaway smoke test output
+castaway_smoke_result.txt
+castaway_screenshot.png
+
+# Scratch, automation and downloaded packs
+Tools/Downloads/
+.playwright-mcp/
+Tools/*.png
+Tools/*.log
+Tools/Previews/
+pirate_files.txt
+*.zip
+*.z0*
+
+# Rust (any depth)
+target/
+[Bb]in/
+[Oo]bj/

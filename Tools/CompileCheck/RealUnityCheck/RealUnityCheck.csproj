@@ -1,0 +1,143 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>CS0067;CS0169;CS0649</NoWarn>
+    <DefineConstants>UNITY_EDITOR;UNITY_2022_3_OR_NEWER;UNITY_6000_0_OR_NEWER;ENABLE_LEGACY_INPUT_MANAGER</DefineConstants>
+    <UnityInstall>C:\Program Files\Unity\Hub\Editor\6000.0.64f1</UnityInstall>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.Cecil"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\Unity.Cecil.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Cecil.Mdb"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\Unity.Cecil.Mdb.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Cecil.Pdb"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\Unity.Cecil.Pdb.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.AccessibilityModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.AccessibilityModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.AdaptivePerformanceModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.AdaptivePerformanceModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.BuildProfileModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.BuildProfileModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.CoreBusinessMetricsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreBusinessMetricsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.CoreModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.DeviceSimulatorModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.DiagnosticsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.EditorToolbarModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.EditorToolbarModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.EmbreeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.EmbreeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.GIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.GIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.GraphicsStateCollectionSerializerModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphicsStateCollectionSerializerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.GraphViewModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphViewModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.GridAndSnapModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.GridAndSnapModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.GridModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.GridModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.InAppPurchasingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.InAppPurchasingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.LevelPlayModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.LevelPlayModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.MultiplayerModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.MultiplayerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.Physics2DModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.Physics2DModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.PhysicsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.PresetsUIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.PresetsUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.PropertiesModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.PropertiesModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.QuickSearchModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.QuickSearchModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SafeModeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SafeModeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneTemplateModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SceneViewModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneViewModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.ShaderFoundryModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.ShaderFoundryModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SketchUpModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SketchUpModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SpriteMaskModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteMaskModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SpriteShapeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteShapeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.SubstanceModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.SubstanceModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TerrainModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TerrainModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreFontEngineModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreTextEngineModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TextRenderingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TilemapModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TilemapModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.TreeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.TreeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UIAutomationModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIAutomationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UIBuilderModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIBuilderModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UIElementsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsSamplesModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UmbraModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UmbraModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.UnityConnectModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.VFXModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.VFXModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.VideoModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.VideoModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEditor.XRModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEditor.XRModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AccessibilityModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AccessibilityModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AMDModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AMDModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AndroidJNIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AnimationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ARModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ARModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AssetBundleModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AssetBundleModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.AudioModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ClothModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClothModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ClusterInputModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterInputModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterRendererModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ContentLoadModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ContentLoadModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CrashReportingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.CrashReportingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.DirectorModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.DirectorModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.DSPGraphModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.DSPGraphModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.GameCenterModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.GameCenterModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.GIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.GIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.GraphicsStateCollectionSerializerModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.GraphicsStateCollectionSerializerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.GridModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.GridModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.HierarchyCoreModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.HierarchyCoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.HotReloadModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.HotReloadModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputForUIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputForUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.JSONSerializeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.LocalizationModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.LocalizationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.MarshallingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.MarshallingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.MultiplayerModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.MultiplayerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.NVIDIAModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.NVIDIAModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ParticleSystemModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.PerformanceReportingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.Physics2DModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.Physics2DModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PropertiesModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.PropertiesModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ScreenCaptureModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ShaderVariantAnalyticsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.ShaderVariantAnalyticsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.SharedInternalsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteMaskModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteShapeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.StreamingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.StreamingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.SubstanceModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubstanceModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.SubsystemsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubsystemsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TerrainModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainPhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreFontEngineModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreTextEngineModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TilemapModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TilemapModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TLSModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.TLSModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIElementsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UmbraModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UmbraModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsCommonModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityConnectModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityConnectModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityCurlModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityCurlModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityTestProtocolModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAudioModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestTextureModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestWWWModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.VehiclesModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.VehiclesModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.VFXModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.VFXModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.VideoModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.VideoModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.VirtualTexturingModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.VirtualTexturingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.VRModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.VRModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.WindModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.WindModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.XRModule"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Managed\UnityEngine\UnityEngine.XRModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Resources\PackageManager\ProjectTemplates\libcache\com.unity.template.2d-cross-platform-5.1.0\ScriptAssemblies\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="C:\Users\maryc\Desktop\Castaway\Assets\Scripts\**\*.cs" />
+    <Compile Include="C:\Users\maryc\Desktop\Castaway\Assets\Editor\**\*.cs" />
+  </ItemGroup>
+</Project>

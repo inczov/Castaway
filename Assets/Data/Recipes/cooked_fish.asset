@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3940a6a7174cb5f4a91f6964a64306c4, type: 3}
+  m_Name: cooked_fish
+  m_EditorClassIdentifier: 
+  recipeId: cooked_fish
+  displayName: Cooked Fish
+  output: {fileID: 11400000, guid: dfacbae810ac6e045a62e7f15c499011, type: 2}
+  outputAmount: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 0c1d7eb4c0001b04a8c6f2a2e77f6e47, type: 2}
+    amount: 1
+  requiredStation: 1

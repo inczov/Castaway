@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3940a6a7174cb5f4a91f6964a64306c4, type: 3}
+  m_Name: torch
+  m_EditorClassIdentifier: 
+  recipeId: torch
+  displayName: Torch
+  output: {fileID: 11400000, guid: 015de78de2b0ce7428ef5f7a8f71dd69, type: 2}
+  outputAmount: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 7c0f0ff4aec92794f88cdbe0340eb37d, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 2c948181289404b429a516db35a70fd7, type: 2}
+    amount: 2
+  requiredStation: 0

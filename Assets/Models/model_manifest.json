@@ -1,0 +1,180 @@
+{
+  "models": [
+    {
+      "name": "raft_floor",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": -0.0800, "z": 0.0000 },
+      "colliderSize": { "x": 2.0000, "y": 0.1600, "z": 2.0000 },
+      "parts": [
+        { "file": "raft_floor_wood.obj", "material": "wood" }
+      ]
+    },
+    {
+      "name": "raft_hull",
+      "collider": "none",
+      "colliderCenter": { "x": 0.0000, "y": 0.0000, "z": 0.0000 },
+      "colliderSize": { "x": 0.0000, "y": 0.0000, "z": 0.0000 },
+      "parts": [
+        { "file": "raft_hull_wood.obj", "material": "wood_dark" }
+      ]
+    },
+    {
+      "name": "wall",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.9000, "z": 0.0000 },
+      "colliderSize": { "x": 2.0000, "y": 1.8000, "z": 0.2400 },
+      "parts": [
+        { "file": "wall_wood.obj", "material": "wood" }
+      ]
+    },
+    {
+      "name": "campfire",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.2500, "z": 0.0000 },
+      "colliderSize": { "x": 1.1000, "y": 0.5000, "z": 1.1000 },
+      "parts": [
+        { "file": "campfire_stones.obj", "material": "stone" },
+        { "file": "campfire_logs.obj", "material": "wood_dark" },
+        { "file": "campfire_embers.obj", "material": "ember" }
+      ]
+    },
+    {
+      "name": "workbench",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.4800, "z": 0.0000 },
+      "colliderSize": { "x": 1.5500, "y": 0.9500, "z": 0.7500 },
+      "parts": [
+        { "file": "workbench_wood.obj", "material": "wood" },
+        { "file": "workbench_tools.obj", "material": "metal" }
+      ]
+    },
+    {
+      "name": "chest",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.3300, "z": 0.0000 },
+      "colliderSize": { "x": 0.9500, "y": 0.6600, "z": 0.6500 },
+      "parts": [
+        { "file": "chest_wood.obj", "material": "wood" },
+        { "file": "chest_metal.obj", "material": "metal" }
+      ]
+    },
+    {
+      "name": "net",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.8000, "z": 0.0000 },
+      "colliderSize": { "x": 1.3500, "y": 1.6500, "z": 0.2500 },
+      "parts": [
+        { "file": "net_frame.obj", "material": "wood" },
+        { "file": "net_net.obj", "material": "cloth" }
+      ]
+    },
+    {
+      "name": "sail",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 1.6500, "z": 0.0000 },
+      "colliderSize": { "x": 0.4000, "y": 3.3000, "z": 2.0000 },
+      "parts": [
+        { "file": "sail_mast.obj", "material": "wood" },
+        { "file": "sail_cloth.obj", "material": "cloth" }
+      ]
+    },
+    {
+      "name": "helm",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.7000, "z": 0.0000 },
+      "colliderSize": { "x": 0.8000, "y": 1.4000, "z": 0.6000 },
+      "parts": [
+        { "file": "helm_wood.obj", "material": "wood" }
+      ]
+    },
+    {
+      "name": "palm_tree",
+      "collider": "capsule",
+      "colliderCenter": { "x": 0.0000, "y": 2.2000, "z": 0.0000 },
+      "colliderSize": { "x": 0.3500, "y": 4.4000, "z": 0.3500 },
+      "parts": [
+        { "file": "palm_tree_trunk.obj", "material": "wood" },
+        { "file": "palm_tree_leaves.obj", "material": "leaf" }
+      ]
+    },
+    {
+      "name": "pine_tree",
+      "collider": "capsule",
+      "colliderCenter": { "x": 0.0000, "y": 1.7500, "z": 0.0000 },
+      "colliderSize": { "x": 0.3000, "y": 3.5000, "z": 0.3000 },
+      "parts": [
+        { "file": "pine_tree_trunk.obj", "material": "wood_dark" },
+        { "file": "pine_tree_leaves.obj", "material": "leaf_dark" }
+      ]
+    },
+    {
+      "name": "rock",
+      "collider": "box",
+      "colliderCenter": { "x": 0.1500, "y": 0.4000, "z": 0.1000 },
+      "colliderSize": { "x": 1.3000, "y": 0.8000, "z": 1.0000 },
+      "parts": [
+        { "file": "rock_stone.obj", "material": "stone" }
+      ]
+    },
+    {
+      "name": "ore_rock",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.4500, "z": 0.0000 },
+      "colliderSize": { "x": 1.2500, "y": 0.9000, "z": 1.1000 },
+      "parts": [
+        { "file": "ore_rock_stone.obj", "material": "stone" },
+        { "file": "ore_rock_ore.obj", "material": "ore" }
+      ]
+    },
+    {
+      "name": "loot_crate",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.3400, "z": 0.0000 },
+      "colliderSize": { "x": 0.8800, "y": 0.7200, "z": 0.8800 },
+      "parts": [
+        { "file": "loot_crate_wood.obj", "material": "wood" },
+        { "file": "loot_crate_metal.obj", "material": "metal" }
+      ]
+    },
+    {
+      "name": "player",
+      "collider": "capsule",
+      "colliderCenter": { "x": 0.0000, "y": 0.9000, "z": 0.0000 },
+      "colliderSize": { "x": 0.3200, "y": 1.8000, "z": 0.3200 },
+      "parts": [
+        { "file": "player_cloth.obj", "material": "player_cloth" },
+        { "file": "player_skin.obj", "material": "skin" },
+        { "file": "player_hair.obj", "material": "hair" }
+      ]
+    },
+    {
+      "name": "shadow_enemy",
+      "collider": "capsule",
+      "colliderCenter": { "x": 0.0000, "y": 0.8000, "z": 0.0000 },
+      "colliderSize": { "x": 0.4000, "y": 1.6000, "z": 0.4000 },
+      "parts": [
+        { "file": "shadow_enemy_shadow.obj", "material": "shadow" },
+        { "file": "shadow_enemy_eyes.obj", "material": "eye" }
+      ]
+    },
+    {
+      "name": "barrel",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.3800, "z": 0.0000 },
+      "colliderSize": { "x": 0.7200, "y": 0.7600, "z": 0.7200 },
+      "parts": [
+        { "file": "barrel_wood.obj", "material": "wood" },
+        { "file": "barrel_metal.obj", "material": "metal" }
+      ]
+    },
+    {
+      "name": "debris_plank",
+      "collider": "box",
+      "colliderCenter": { "x": 0.0000, "y": 0.0500, "z": 0.0000 },
+      "colliderSize": { "x": 0.6000, "y": 0.1200, "z": 1.6000 },
+      "parts": [
+        { "file": "debris_plank_wood.obj", "material": "wood" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6247807667521226954
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5946911462160856985}
+  - component: {fileID: 1140387706298591099}
+  - component: {fileID: 4876697581813092943}
+  - component: {fileID: 8429112476867003768}
+  - component: {fileID: 4930970906138479233}
+  m_Layer: 0
+  m_Name: Island
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5946911462160856985
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6247807667521226954}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &1140387706298591099
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6247807667521226954}
+  m_Mesh: {fileID: 0}
+--- !u!23 &4876697581813092943
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6247807667521226954}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a793a92387f17234583a35c868aedc4a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &8429112476867003768
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6247807667521226954}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}
+--- !u!114 &4930970906138479233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6247807667521226954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885290c0c36a6674b951be8be39a73b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  radius: 18
+  rings: 32
+  segments: 80
+  heightScale: 5
+  noiseScale: 0.11
+  terrainMaterial: {fileID: 2100000, guid: a793a92387f17234583a35c868aedc4a, type: 2}
+  palmPrefabs:
+  - {fileID: 9204154750652148279, guid: db86edd38d0257f4985e9400ad475f43, type: 3}
+  - {fileID: 6417596616583258496, guid: fb3b917c8d7c6ef49ade483330b6803f, type: 3}
+  - {fileID: 7744308486176617845, guid: 00c67f20bdd44fe4fb512c06dab2e5b6, type: 3}
+  palmCount: 12
+  rockPrefabs:
+  - {fileID: 3850262242281012654, guid: 4faed5c6545e9d2449a10c44d409a643, type: 3}
+  - {fileID: 5512591774290635708, guid: a8a446d7a14b1ab4db617b8f93ef84d9, type: 3}
+  - {fileID: 1863079144425303485, guid: c55296d08d181c641915db42e31d6e65, type: 3}
+  - {fileID: 3443423969971509918, guid: 878753d2d91d27641a08e960d9d7be8e, type: 3}
+  rockCount: 10
+  cratePrefab: {fileID: 3288915469070007765, guid: 385a62c105c2eae4381d524ca068ec82, type: 3}
+  cliffPrefabs:
+  - {fileID: 4055022299792229424, guid: c977eb0836d7e1e479634b08b5d84249, type: 3}
+  - {fileID: 7338400953851061387, guid: 3e5a19fe745d3ca498e15b25d43df459, type: 3}
+  - {fileID: 2304961762587518878, guid: 662964e1ea4e2654ea15954221b1b8b7, type: 3}
+  - {fileID: 7819639131617707616, guid: a8699814a44fb394dbe05f383360d4de, type: 3}
+  cliffCount: 9
+  dockPrefab: {fileID: 906474530869431, guid: da58a9cbc459256409b5d384161d1807, type: 3}
+  decorPrefabs:
+  - {fileID: 3616633215727252071, guid: 9df4e0d238b8d9c4397ce572d0a8166f, type: 3}
+  - {fileID: 8930264718491015343, guid: f2d81a212014fd74aa133fece14da3e1, type: 3}
+  - {fileID: 1948007959258661795, guid: 5bd719886776f7e4781f8387315d7433, type: 3}
+  - {fileID: 2333096477368001556, guid: be4c4edb782ccd648a237bb72c004b86, type: 3}
+  - {fileID: 4700305089218249767, guid: d17204b7f64c2f24d935e806c64eceb1, type: 3}
+  - {fileID: 8247346713868841050, guid: e4cd886fd7ce3154b8583a38fb91ee8b, type: 3}
+  - {fileID: 1905195017706660780, guid: 997e3b16c507ee14d8d606968ac7637b, type: 3}
+  - {fileID: 5507186390957508481, guid: f59656221e9ac5945b5d689af920dcdc, type: 3}
+  - {fileID: 7941179615776361761, guid: 3c523d9e74b930544a3f7c7ca11152f2, type: 3}
+  - {fileID: 7777592114972274734, guid: 2203173852a87ce488101f7c2feb5ecc, type: 3}
+  - {fileID: 8352256379019353678, guid: 9421cb17e1395674282608a2726aacb3, type: 3}
+  - {fileID: 2735640591922216874, guid: 0115c054bbcbe8f49a821751041801a2, type: 3}
+  - {fileID: 3616633215727252071, guid: 9df4e0d238b8d9c4397ce572d0a8166f, type: 3}
+  decorCount: 12
+  wreckPrefab: {fileID: 8446261470266005868, guid: 8e625ca9f52bbf541ba3e83cbe932290, type: 3}
+  meshFilter: {fileID: 0}
+  meshRenderer: {fileID: 0}
+  meshCollider: {fileID: 0}

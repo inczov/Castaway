@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3940a6a7174cb5f4a91f6964a64306c4, type: 3}
+  m_Name: rope
+  m_EditorClassIdentifier: 
+  recipeId: rope
+  displayName: Rope
+  output: {fileID: 11400000, guid: f2f17f9b169b20a499dfa676bbb51300, type: 2}
+  outputAmount: 2
+  ingredients:
+  - item: {fileID: 11400000, guid: 2c948181289404b429a516db35a70fd7, type: 2}
+    amount: 3
+  requiredStation: 0

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0e4f08ed7844d4ab87fda5f419a2ca, type: 3}
+  m_Name: floor_extension
+  m_EditorClassIdentifier: 
+  buildingId: floor_extension
+  displayName: Raft Section
+  description: Extend the raft with another 2x2 deck tile.
+  icon: {fileID: 0}
+  category: 0
+  prefab: {fileID: 7754775098503470863, guid: 1060f9c3db2eb2c409a4b3bcc8be2f0d, type: 3}
+  localOffset: {x: 0, y: 0, z: 0}
+  isFloorExtension: 1
+  requiresFloor: 1
+  showInBuildMenu: 1
+  costItem: {fileID: 11400000, guid: 7c0f0ff4aec92794f88cdbe0340eb37d, type: 2}
+  costAmount: 1
+  maxHealth: 50

@@ -1,0 +1,15 @@
+[package]
+name = "castaway-meshgen"
+version = "0.1.0"
+edition = "2021"
+description = "Procedural low-poly mesh generator for the Castaway Unity prototype"
+license = "MIT"
+
+[dependencies]
+# Open-source Rust mesh library (MIT) used for the optional GLB export path.
+# Source: https://github.com/NoAuxCordAudi/mesh-tools
+mesh-tools = "0.22.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

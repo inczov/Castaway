@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7afeed54a452578409821f65ad03015b, type: 3}
+  m_Name: wooden_spear
+  m_EditorClassIdentifier: 
+  itemId: wooden_spear
+  displayName: Wooden Spear
+  description: Keeps the fog shadows at bay.
+  icon: {fileID: 21300000, guid: 564ce37c34a983241a16deef12efd75f, type: 3}
+  category: 2
+  toolType: 3
+  maxStack: 1
+  damage: 18
+  durability: 80
+  hungerRestore: 0
+  healthRestore: 0
