@@ -17,7 +17,7 @@ MonoBehaviour:
   description: "Wind power \u2014 no more rowing. Steer and set speed at the helm."
   icon: {fileID: 0}
   category: 2
-  prefab: {fileID: 2837914826643513514, guid: a0c28159f16e2a145a50db3428e92a5c, type: 3}
+  prefab: {fileID: 2764192250098845588, guid: a0c28159f16e2a145a50db3428e92a5c, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

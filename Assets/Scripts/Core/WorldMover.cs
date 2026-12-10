@@ -53,6 +53,28 @@ namespace Castaway.Core
                 return;
             }
 
+            // Real helm steering: rotate the raft, then move along its bow.
+            Quaternion previousRotation = raft.rotation;
+            float steering = raftController.Steering;
+            if (Mathf.Abs(steering) > 0.01f)
+            {
+                float yawDelta = steering * raftController.TurnSpeed * Time.deltaTime;
+                raft.Rotate(0f, yawDelta, 0f);
+                Castaway.Player.IsometricCamera view = UnityEngine.Object.FindFirstObjectByType<Castaway.Player.IsometricCamera>();
+                if (view != null && raftController.AtHelm)
+                {
+                    view.AddYaw(yawDelta);
+                }
+            }
+            Quaternion rotationDelta = raft.rotation * Quaternion.Inverse(previousRotation);
+            if (Castaway.Player.PlayerController.Instance != null
+                && Castaway.Player.PlayerController.Instance.IsAboardRaft
+                && player != null)
+            {
+                player.position = raft.position + rotationDelta * (player.position - raft.position);
+                player.rotation = rotationDelta * player.rotation;
+            }
+
             Vector3 velocity = raftController.CurrentVelocity;
             Vector3 delta = velocity * Time.deltaTime;
 

@@ -18,7 +18,7 @@ namespace Castaway.Raft
         [SerializeField] private float currentSpeed = 1.5f;
         [SerializeField] private float minSpeed = 0.4f;
         [SerializeField] private float maxSpeed = 4f;
-        [SerializeField] private float lateralSpeed = 2.2f;
+        [SerializeField] private float turnSpeed = 42f;
         [SerializeField] private float steering = 0f;
         [SerializeField] private float steerReturnSpeed = 1.6f;
         [SerializeField] private bool hasSail = false;
@@ -34,7 +34,7 @@ namespace Castaway.Raft
 
         public Vector3 CurrentVelocity
         {
-            get { return new Vector3(steering * lateralSpeed, 0f, currentSpeed); }
+            get { return transform.forward * currentSpeed; }
         }
 
         public float CurrentSpeed
@@ -54,6 +54,11 @@ namespace Castaway.Raft
         }
 
         public bool IsRowing { get; private set; }
+
+        public float TurnSpeed
+        {
+            get { return turnSpeed; }
+        }
 
         private void Awake()
         {

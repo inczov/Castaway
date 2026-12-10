@@ -144,6 +144,19 @@ namespace Castaway.EditorTools
             waterRenderer.receiveShadows = false;
             water.AddComponent<WaterSurface>();
 
+            // Sandy seabed under the shallow, translucent water. It is a child
+            // of the ocean so it follows the raft automatically.
+            GameObject seabed = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
+            seabed.name = "Seabed";
+            seabed.transform.SetParent(water.transform, false);
+            seabed.transform.localPosition = new Vector3(0f, -5.5f, 0f);
+            seabed.transform.localScale = new Vector3(420f, 0.5f, 420f);
+            UnityEngine.Object.DestroyImmediate(seabed.GetComponent<Collider>());
+            MeshRenderer seabedRenderer = seabed.GetComponent<MeshRenderer>();
+            seabedRenderer.sharedMaterial = materials["sand"];
+            seabedRenderer.shadowCastingMode = ShadowCastingMode.Off;
+            seabedRenderer.receiveShadows = false;
+
             GameObject probeObject = new GameObject("Reflection Probe");
             probeObject.transform.position = Vector3.zero;
             ReflectionProbe probe = probeObject.AddComponent<ReflectionProbe>();

@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Steers the raft.
   icon: {fileID: 0}
   category: 2
-  prefab: {fileID: 1740196567505762736, guid: fff897e8660c12f4cb0283a91e6a70d9, type: 3}
+  prefab: {fileID: 1378337342481344988, guid: fff897e8660c12f4cb0283a91e6a70d9, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

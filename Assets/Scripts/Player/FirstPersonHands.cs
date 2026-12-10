@@ -19,7 +19,7 @@ namespace Castaway.Player
         private GameObject pickaxe;
         private GameObject axe;
         private GameObject torch;
-        private Vector3 basePosition = new Vector3(0.34f, -0.32f, 0.62f);
+        private Vector3 basePosition = new Vector3(0.42f, -0.42f, 0.85f);
         private InventorySystem inventory;
         private CharacterController controller;
 
@@ -37,6 +37,7 @@ namespace Castaway.Player
             viewRoot.SetParent(transform, false);
             viewRoot.localPosition = basePosition;
             viewRoot.localRotation = Quaternion.Euler(0f, -12f, 0f);
+            viewRoot.localScale = Vector3.one * 0.85f;
 
             Part("Hand", PrimitiveType.Capsule, skinMaterial,
                 new Vector3(0f, -0.08f, 0.08f), new Vector3(70f, 0f, -18f), new Vector3(0.09f, 0.16f, 0.09f));

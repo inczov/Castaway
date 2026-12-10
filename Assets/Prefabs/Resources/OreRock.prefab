@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &7566091431033744038
+--- !u!1001 &8256274482016861882
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -8,74 +8,74 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 185225389013661378, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_Name
-      value: OreRock
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3637061662105420684, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5284194711342165676, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+    - target: {fileID: 1658078851768105044, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f26ab78441d6e7148882289b16c88baf, type: 2}
+    - target: {fileID: 4415672276402713231, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_Name
+      value: OreRock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119072182348809373, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 185225389013661378, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 4415672276402713231, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 168611845972398834}
+      addedObject: {fileID: 8107259737349706126}
   m_SourcePrefab: {fileID: 100100000, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
---- !u!1 &7751299223549533284 stripped
+--- !u!1 &5752138440875084853 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 185225389013661378, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
-  m_PrefabInstance: {fileID: 7566091431033744038}
+  m_CorrespondingSourceObject: {fileID: 4415672276402713231, guid: eba6b02967e8c1648a7ddd6849119f33, type: 3}
+  m_PrefabInstance: {fileID: 8256274482016861882}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &168611845972398834
+--- !u!114 &8107259737349706126
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7751299223549533284}
+  m_GameObject: {fileID: 5752138440875084853}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 76c429759d609e141a0e5a523fffe7c8, type: 3}

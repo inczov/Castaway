@@ -1,4 +1,5 @@
 using Castaway.Core;
+using Castaway.World;
 using UnityEngine;
 
 namespace Castaway.Player
@@ -27,6 +28,7 @@ namespace Castaway.Player
         private bool controlEnabled = true;
 
         public bool IsAboardRaft { get; private set; } = true;
+        public bool IsSwimming { get; private set; }
         public bool ControlEnabled
         {
             get { return controlEnabled; }
@@ -85,13 +87,29 @@ namespace Castaway.Player
                 speed = sprintSpeed;
             }
 
-            if (controller.isGrounded && verticalVelocity < 0f)
-            {
-                verticalVelocity = -2f;
-            }
-            verticalVelocity += gravity * Time.deltaTime;
+            WaterSurface water = WaterSurface.Instance;
+            float waterY = water != null ? water.SampleHeight(transform.position) : -0.55f;
+            IsSwimming = !IsAboardRaft && water != null && transform.position.y < waterY + 0.55f;
 
-            Vector3 motion = moveDirection * speed + Vector3.up * verticalVelocity;
+            Vector3 motion;
+            if (IsSwimming)
+            {
+                // Buoyant swimming: keep the head above the swell instead of
+                // sinking and getting teleported back to the raft.
+                verticalVelocity = 0f;
+                float targetY = waterY - 0.35f;
+                float rise = Mathf.Clamp((targetY - transform.position.y) * 5f, -3f, 3f);
+                motion = moveDirection * (speed * 0.55f) + Vector3.up * rise;
+            }
+            else
+            {
+                if (controller.isGrounded && verticalVelocity < 0f)
+                {
+                    verticalVelocity = -2f;
+                }
+                verticalVelocity += gravity * Time.deltaTime;
+                motion = moveDirection * speed + Vector3.up * verticalVelocity;
+            }
             controller.Move(motion * Time.deltaTime);
 
             UpdateFacing();
@@ -125,7 +143,7 @@ namespace Castaway.Player
 
         private void CheckFallBounds()
         {
-            if (transform.position.y < -5f)
+            if (transform.position.y < -12f)
             {
                 if (GameManager.Instance != null)
                 {

@@ -115,7 +115,7 @@ namespace Castaway.EditorTools
             // No mast at all. A single loose oar is the only propulsion:
             // hold SPACE to row until the player crafts and installs a sail.
             // ------------------------------------------------------------------
-            Transform oar = CreateRaftChild(props, "Rowing Oar", new Vector3(0.9f, 0.18f, -0.7f));
+            Transform oar = CreateRaftChild(props, "Rowing Oar", new Vector3(-1.75f, 0.12f, -2.2f));
             oar.localRotation = Quaternion.Euler(0f, 28f, -12f);
             AddPart(oar, "Shaft", PrimitiveType.Cylinder,
                 new Vector3(0f, 0f, 0f), Quaternion.Euler(76f, 0f, 0f),

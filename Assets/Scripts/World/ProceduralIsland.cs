@@ -133,12 +133,15 @@ namespace Castaway.World
                     int c = nextStart + next;
                     int d = currentStart + next;
 
+                    // Same winding as the center fan (a, c, b). The previous
+                    // order faced downwards, so the mesh collider treated the
+                    // island top as a backface and the player fell through it.
                     triangles.Add(a);
+                    triangles.Add(c);
                     triangles.Add(b);
-                    triangles.Add(c);
                     triangles.Add(a);
-                    triangles.Add(c);
                     triangles.Add(d);
+                    triangles.Add(c);
                 }
             }
 

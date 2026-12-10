@@ -126,6 +126,11 @@ namespace Castaway.Player
             transform.rotation = Quaternion.Euler(pitch, yaw, 0f);
         }
 
+        public void AddYaw(float delta)
+        {
+            yaw += delta;
+        }
+
         public void ResetLook(float newYaw = 42f, float newPitch = -2f)
         {
             yaw = newYaw;

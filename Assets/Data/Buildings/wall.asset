@@ -17,7 +17,7 @@ MonoBehaviour:
   description: A sturdy rail that keeps shadows out.
   icon: {fileID: 0}
   category: 1
-  prefab: {fileID: 8360113378981279227, guid: ddbc45489d9b1d645ad23411959f7fdf, type: 3}
+  prefab: {fileID: 674468962317475013, guid: ddbc45489d9b1d645ad23411959f7fdf, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1
