@@ -1,3 +1,4 @@
+using Castaway.World;
 using UnityEngine;
 
 namespace Castaway.Core
@@ -54,6 +55,30 @@ namespace Castaway.Core
 
             Vector3 velocity = raftController.CurrentVelocity;
             Vector3 delta = velocity * Time.deltaTime;
+
+            // Solid islands: slide along their shore instead of sailing
+            // through the terrain and cliffs.
+            Vector3 next = raft.position + delta;
+            if (IslandSpawner.Instance != null)
+            {
+                ProceduralIsland blocker = IslandSpawner.Instance.FindNearestIsland(next, 70f);
+                if (blocker != null)
+                {
+                    Vector3 away = next - blocker.transform.position;
+                    away.y = 0f;
+                    float minimum = blocker.Radius + 2.8f;
+                    if (away.magnitude < minimum && away.sqrMagnitude > 0.001f)
+                    {
+                        Vector3 inward = away.normalized;
+                        float towardIsland = Vector3.Dot(delta, inward);
+                        if (towardIsland < 0f)
+                        {
+                            delta -= inward * towardIsland;
+                        }
+                    }
+                }
+            }
+
             LastDelta = delta;
             TraveledDistance += velocity.magnitude * Time.deltaTime;
 

@@ -180,6 +180,8 @@ namespace Castaway.World
             mesh.colors = colors;
 
             meshFilter.sharedMesh = mesh;
+            // Force Unity to rebuild the cooked collision mesh.
+            meshCollider.sharedMesh = null;
             meshCollider.sharedMesh = mesh;
             meshCollider.enabled = true;
             meshCollider.isTrigger = false;

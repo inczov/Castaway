@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Twenty slots of storage.
   icon: {fileID: 0}
   category: 3
-  prefab: {fileID: 68483086967483747, guid: 78832437b268b8a49a8fa47f6ecfb454, type: 3}
+  prefab: {fileID: 1514482673865436287, guid: 78832437b268b8a49a8fa47f6ecfb454, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

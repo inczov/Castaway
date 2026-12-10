@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Light, warmth and cooking. Slows fog shadows.
   icon: {fileID: 0}
   category: 2
-  prefab: {fileID: 8503953722319382163, guid: bf9c2ec8c97be3644b5b1dfef2e71303, type: 3}
+  prefab: {fileID: 2309604296738916852, guid: bf9c2ec8c97be3644b5b1dfef2e71303, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

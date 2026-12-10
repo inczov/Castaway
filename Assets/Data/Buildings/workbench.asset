@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Unlocks advanced crafting.
   icon: {fileID: 0}
   category: 4
-  prefab: {fileID: 3557383668884732675, guid: 016973f166cef0a458cfff0bd00b78bd, type: 3}
+  prefab: {fileID: 7606109239082454435, guid: 016973f166cef0a458cfff0bd00b78bd, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

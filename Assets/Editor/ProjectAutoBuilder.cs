@@ -1038,10 +1038,13 @@ namespace Castaway.EditorTools
             uiPanelSprite = CreateRoundedSprite(DataDir + "/UI/ui_panel.png", 48, 12, new Color(1f, 1f, 1f, 1f));
             uiSlotSprite = CreateRoundedSprite(DataDir + "/UI/ui_slot.png", 40, 8, new Color(1f, 1f, 1f, 1f));
             uiFillSprite = CreateRoundedSprite(DataDir + "/UI/ui_fill.png", 16, 4, new Color(1f, 1f, 1f, 1f));
-            uiFont = Font.CreateDynamicFontFromOSFont(new[] { "Segoe UI", "Tahoma", "Arial" }, 18);
+            // The built-in legacy font is guaranteed to have a UGUI font
+            // material in the editor and in builds. OS dynamic fonts silently
+            // rendered blank in this project's windows.
+            uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             if (uiFont == null)
             {
-                uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+                uiFont = Font.CreateDynamicFontFromOSFont("Arial", 18);
             }
         }
 

@@ -74,7 +74,7 @@ namespace Castaway.EditorTools
             InventorySystem inventory = player.GetComponent<InventorySystem>();
             CraftingSystem crafting = player.GetComponent<CraftingSystem>();
 
-            IsometricCamera isometricCamera = CreateCamera(player.transform);
+            IsometricCamera isometricCamera = CreateCamera(player.transform, materials);
             Camera sceneCamera = isometricCamera.GetComponent<Camera>();
             CreatePostProcessing(managers.transform, sceneCamera);
             Wire(buildingSystem, "isometricCamera", isometricCamera);
@@ -293,7 +293,7 @@ namespace Castaway.EditorTools
             return sun;
         }
 
-        private static IsometricCamera CreateCamera(Transform target)
+        private static IsometricCamera CreateCamera(Transform target, Dictionary<string, Material> materials)
         {
             GameObject cameraObject = new GameObject("Main Camera");
             cameraObject.tag = "MainCamera";
@@ -315,6 +315,14 @@ namespace Castaway.EditorTools
             Wire(isometric, "oceanBob", 0.08f);
             Wire(isometric, "sway", 0.03f);
             isometric.SetTarget(target);
+
+            GameObject view = new GameObject("First Person View");
+            view.transform.SetParent(cameraObject.transform, false);
+            FirstPersonHands hands = view.AddComponent<FirstPersonHands>();
+            Wire(hands, "skinMaterial", materials["skin"]);
+            Wire(hands, "woodMaterial", materials["deck_wood"]);
+            Wire(hands, "metalMaterial", materials["metal"]);
+            Wire(hands, "flameMaterial", materials["ember"]);
             return isometric;
         }
 

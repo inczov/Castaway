@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Catches drifting debris while the raft moves.
   icon: {fileID: 0}
   category: 4
-  prefab: {fileID: 1767742522447837009, guid: a64c320a93ba5d2469c7457f12ae2ad0, type: 3}
+  prefab: {fileID: 8169630715532659099, guid: a64c320a93ba5d2469c7457f12ae2ad0, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 0
   requiresFloor: 1

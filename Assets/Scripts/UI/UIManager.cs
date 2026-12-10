@@ -1,4 +1,6 @@
+using Castaway.Core;
 using Castaway.Crafting;
+using Castaway.Player;
 using Castaway.Raft;
 using UnityEngine;
 
@@ -66,6 +68,25 @@ namespace Castaway.UI
 
         private void Update()
         {
+            // Every menu, window and build mode needs a visible cursor. The
+            // first-person camera only reads mouse look while it is locked.
+            bool menuOpen = MainMenuController.Instance != null && MainMenuController.Instance.IsMenuOpen;
+            if (menuOpen || IsAnyPanelOpen)
+            {
+                if (Cursor.lockState != CursorLockMode.None)
+                {
+                    Cursor.lockState = CursorLockMode.None;
+                    Cursor.visible = true;
+                }
+            }
+            else if (Time.timeScale > 0f && PlayerController.Instance != null
+                && PlayerController.Instance.IsAboardRaft
+                && Cursor.lockState != CursorLockMode.Locked)
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
+
             if (Time.timeScale <= 0f)
             {
                 return;

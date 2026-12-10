@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Extend the raft with another 2x2 deck tile.
   icon: {fileID: 0}
   category: 0
-  prefab: {fileID: 7754775098503470863, guid: 1060f9c3db2eb2c409a4b3bcc8be2f0d, type: 3}
+  prefab: {fileID: 1147105722420986507, guid: 1060f9c3db2eb2c409a4b3bcc8be2f0d, type: 3}
   localOffset: {x: 0, y: 0, z: 0}
   isFloorExtension: 1
   requiresFloor: 1
